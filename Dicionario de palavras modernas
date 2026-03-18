@@ -1,0 +1,34 @@
+import time
+print('Este é um dicionário de palavras modernas')
+time.sleep(0.5)
+print('Você pode usar ele para achar o significado de palavras novas que você não conhece')
+time.sleep(1)
+print('Aqui está alguns exemplos de palavras que você pode pesquisar: vc, vdd, stalkear, cringe, hater, vlw, pq, download, tbm, sdd,tmj, entre outras')
+time.sleep(2)
+dict = {
+    'vc': 'Abreviação da palavra -você-',
+    'vdd': 'Abreviação da palavra -verdade-',
+    'stalkear': 'Investigar a vida de alguém online',
+    'cringe': 'Algo vergonhoso ou constrangedor',
+    'hater': 'Pessoa que está constantemente criticando os outros',
+    'vlw': 'Abreviação da palavra -valeu-',
+    'pq': 'Abreviação de -porque- ou -por que-',
+    'tbm': 'Abreviação da palavra -também-',
+    'sdd': 'Abreviação da palavra -saudade-',
+    'tmj': 'Abreviação de -tamo junto-',
+    's': 'Abreviação da palavra -sim-',
+    'n': 'Abreviação de -não-',
+    'msg': 'Abreviação de -mensagem-',
+    'download': 'Fazer um download é o mesmo que baixar algo da internet',
+    'flopar': 'Quando algo não atinge sucesso/fracassa'
+}
+
+while True:
+    x = input('Digite uma palavra moderna que você não entende').lower()
+
+    if x in dict.keys():
+        print(dict[x])
+        time.sleep(1)
+    else:
+        print('Não há registros dessa palavra')
+        time.sleep(1)
